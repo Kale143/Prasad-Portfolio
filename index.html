@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prasad Kale - AWS DevOps Engineer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Prasad Kale</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="typing-text">Hi, I'm Prasad Kale</span>
+                    </h1>
+                    <h2 class="hero-subtitle">AWS DevOps Engineer</h2>
+                    <p class="hero-description">
+                        Passionate about cloud infrastructure, automation, and building scalable solutions. 
+                        Experienced in AWS services, CI/CD pipelines, and infrastructure as code.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                        <a href="#projects" class="btn btn-secondary">View Projects</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="profile-card">
+                        <div class="profile-avatar">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <div class="floating-icons">
+                            <i class="fab fa-aws floating-icon" style="--delay: 0s"></i>
+                            <i class="fab fa-docker floating-icon" style="--delay: 1s"></i>
+                            <i class="fab fa-jenkins floating-icon" style="--delay: 2s"></i>
+                            <i class="fab fa-linux floating-icon" style="--delay: 3s"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-description">
+                        I'm a dedicated AWS DevOps Engineer based in Pune, India, with expertise in cloud infrastructure 
+                        management and automation. Currently pursuing Master in Cloud Architecture, I specialize in 
+                        designing scalable cloud solutions and implementing robust CI/CD pipelines.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">1+</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">10+</div>
+                            <div class="stat-label">AWS Services</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Pune, India</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>prasadkale1618@gmail.com</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 9579077942</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Bachelor of Computer Application</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>DevOps-Cloud Intern</h3>
+                        <h4>Booster Natwave Solution Pvt Ltd</h4>
+                        <span class="timeline-date">March 2025 - Present</span>
+                        <ul class="timeline-list">
+                            <li>Managed manual code deployments, ensuring error-free and timely application releases</li>
+                            <li>Configured and maintained CloudWatch alarms for monitoring AWS resource performance</li>
+                            <li>Installed and updated server packages (Nginx, Apache, Node.js, PHP) for compatibility and security</li>
+                            <li>Automated routine tasks using Bash scripting and crontab, reducing manual effort</li>
+                            <li>Implemented AWS infrastructure security measures including IAM policies and VPC configurations</li>
+                            <li>Designed and implemented cloud architectures tailored for scalability and reliability</li>
+                            <li>Configured SSL certificates on Apache and NGINX servers to secure web applications</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+<!--    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Cloud Platforms</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">AWS EC2</span>
+                        <span class="skill-tag">ELB</span>
+                        <span class="skill-tag">S3</span>
+                        <span class="skill-tag">IAM</span>
+                        <span class="skill-tag">Auto Scaling</span>
+                        <span class="skill-tag">VPC</span>
+                        <span class="skill-tag">Route53</span>
+                        <span class="skill-tag">SNS</span>
+                        <span class="skill-tag">RDS</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>DNS Management</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">GoDaddy</span>
+                        <span class="skill-tag">Route 53</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Infrastructure as Code</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">Terraform</span>
+                        <span class="skill-tag">Ansible</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>CI/CD Tools</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">Jenkins</span>
+                        <span class="skill-tag">GitHub Actions</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Monitoring & Logging</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">Prometheus</span>
+                        <span class="skill-tag">Grafana</span>
+                        <span class="skill-tag">CloudWatch</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Web Servers & Containers</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">Nginx</span>
+                        <span class="skill-tag">Apache</span>
+                        <span class="skill-tag">Docker</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Version Control</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">GitLab</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Operating Systems</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">Linux</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+-->
+<!-- Skills Section -->
+<section id="skills" class="skills">
+    <div class="container">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+
+            <div class="skill-category">
+                <h3><i class="fab fa-aws"></i> Cloud Platforms</h3>
+                <div class="skill-items">
+                    <span class="skill-tag aws"><i class="fab fa-aws"></i> AWS EC2</span>
+                    <span class="skill-tag aws"><i class="fab fa-aws"></i> ELB</span>
+                    <span class="skill-tag aws"><i class="fab fa-aws"></i> S3</span>
+                    <span class="skill-tag aws"><i class="fab fa-aws"></i> IAM</span>
+                    <span class="skill-tag aws"><i class="fab fa-aws"></i> Auto Scaling</span>
+                    <span class="skill-tag aws"><i class="fab fa-aws"></i> VPC</span>
+                    <span class="skill-tag aws"><i class="fab fa-aws"></i> Route53</span>
+                    <span class="skill-tag aws"><i class="fab fa-aws"></i> SNS</span>
+                    <span class="skill-tag aws"><i class="fab fa-aws"></i> RDS</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3><i class="fas fa-network-wired"></i> DNS Management</h3>
+                <div class="skill-items">
+                    <span class="skill-tag dns"><i class="fas fa-globe"></i> GoDaddy</span>
+                    <span class="skill-tag dns"><i class="fab fa-aws"></i> Route 53</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3><i class="fas fa-code"></i> Infrastructure as Code</h3>
+                <div class="skill-items">
+                    <span class="skill-tag iac"><i class="fas fa-cogs"></i> Terraform</span>
+                    <span class="skill-tag iac"><i class="fas fa-play"></i> Ansible</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3><i class="fas fa-sync-alt"></i> CI/CD Tools</h3>
+                <div class="skill-items">
+                    <span class="skill-tag cicd"><i class="fab fa-jenkins"></i> Jenkins</span>
+                    <span class="skill-tag cicd"><i class="fab fa-github"></i> GitHub Actions</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3><i class="fas fa-chart-line"></i> Monitoring & Logging</h3>
+                <div class="skill-items">
+                    <span class="skill-tag monitoring"><i class="fas fa-chart-pie"></i> Prometheus</span>
+                    <span class="skill-tag monitoring"><i class="fas fa-tachometer-alt"></i> Grafana</span>
+                    <span class="skill-tag monitoring"><i class="fab fa-aws"></i> CloudWatch</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3><i class="fas fa-server"></i> Web Servers & Containers</h3>
+                <div class="skill-items">
+                    <span class="skill-tag server"><i class="fas fa-server"></i> Nginx</span>
+                    <span class="skill-tag server"><i class="fas fa-server"></i> Apache</span>
+                    <span class="skill-tag docker"><i class="fab fa-docker"></i> Docker</span>
+                    <span class="skill-tag k8s"><i class="fas fa-project-diagram"></i> Kubernetes</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3><i class="fas fa-code-branch"></i> Version Control</h3>
+                <div class="skill-items">
+                    <span class="skill-tag git"><i class="fab fa-git-alt"></i> Git</span>
+                    <span class="skill-tag git"><i class="fab fa-github"></i> GitHub</span>
+                    <span class="skill-tag gitlab"><i class="fab fa-gitlab"></i> GitLab</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3><i class="fas fa-terminal"></i> Operating Systems & Scripting</h3>
+                <div class="skill-items">
+                    <span class="skill-tag linux"><i class="fab fa-linux"></i> Linux</span>
+                    <span class="skill-tag code"><i class="fab fa-python"></i> Python</span>
+                    <span class="skill-tag code"><i class="fas fa-terminal"></i> Bash</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Project</h2>
+            <div class="project-card">
+                <div class="project-content">
+                    <h3>Vidhikai - End-to-End Application Setup</h3>
+                    <p>Complete deployment and infrastructure setup for the Vidhikai application, covering all aspects from backend to frontend deployment with comprehensive monitoring and security.</p>
+                    <ul class="project-features">
+                        <li>Set up and deployed application from scratch covering backend, frontend, and infrastructure</li>
+                        <li>Configured web server, application dependencies, and environment variables</li>
+                        <li>Managed domain configuration and SSL setup for secure deployment</li>
+                        <li>Implemented secure deployment using Nginx with proper configurations</li>
+                        <li>Enabled comprehensive logging and monitoring for system health tracking</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span class="tech-tag">AWS</span>
+                        <span class="tech-tag">Nginx</span>
+                        <span class="tech-tag">SSL</span>
+                        <span class="tech-tag">Monitoring</span>
+                        <span class="tech-tag">Linux</span>
+                    </div>
+                </div>
+                <div class="project-image">
+                    <div class="project-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education & Certifications</h2>
+            <div class="education-grid">
+                <div class="education-card">
+                    <div class="education-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Bachelor of Computer Application</h3>
+                    <h4>COCSIT College, Latur</h4>
+                    <span class="education-date">January 2025</span>
+                </div>
+                <div class="education-card">
+                    <div class="education-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>Master in Cloud Architecture</h3>
+                    <h4>Fortune Cloud Technology, Pune</h4>
+                    <span class="education-date">June 2024 - Present</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>I'm always interested in discussing new opportunities and innovative projects in cloud computing and DevOps.</p>
+                    <div class="contact-links">
+                        <a href="mailto:prasadkale1618@gmail.com" class="contact-link">
+                            <i class="fas fa-envelope"></i>
+                            <span>prasadkale1618@gmail.com</span>
+                        </a>
+                        <a href="tel:+919579077942" class="contact-link">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 9579077942</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/prasad-kale-163a21244/" target="_blank" class="contact-link">
+                            <i class="fab fa-linkedin"></i>
+                            <span>LinkedIn Profile</span>
+                        </a>
+                        <a href="https://github.com/Prasadk1618" target="_blank" class="contact-link">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub Profile</span>
+                        </a>
+                        <a href="https://hashnode.com/@Prasad1618" target="_blank" class="contact-link">
+                            <i class="fas fa-blog"></i>
+                            <span>Tech Blogs</span>
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1Th3m7g2rSYqNV3nogdBB3laMiUxvRQed?usp=drive_link" target="_blank" class="contact-link">
+                            <i class="fas fa-certificate"></i>
+                            <span>Certifications</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Prasad Kale. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/prasad-kale-163a21244/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/Prasadk1618" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://hashnode.com/@Prasad1618" target="_blank"><i class="fas fa-blog"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
